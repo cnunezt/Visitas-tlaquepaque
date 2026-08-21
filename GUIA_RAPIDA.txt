@@ -1,0 +1,21 @@
+SISTEMA DE VISITAS A SAN PEDRO TLAQUEPAQUE
+==========================================
+
+OPCION 1 - WINDOWS CON PHP O XAMPP
+1. Descomprime toda la carpeta.
+2. Haz doble clic en iniciar_windows.bat.
+3. Se abrirá el navegador en http://127.0.0.1:8000
+4. Mantén abierta la ventana negra mientras uses el sistema.
+
+OPCION 2 - XAMPP
+1. Copia la carpeta dentro de C:\xampp\htdocs\
+2. Abre XAMPP y enciende Apache.
+3. Entra desde el navegador a:
+   http://localhost/tlaquepaque_visitas/
+
+RESPALDOS
+Antes de borrar información de un mes, entra a "Administrar datos" y usa
+"Descargar respaldo JSON".
+
+Los datos se guardan en:
+data/visitas.json
